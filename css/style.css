@@ -237,6 +237,9 @@ main,
   max-width: 50rem;
   margin-bottom: clamp(3rem, 2rem + 4vw, 5.5rem);
 }
+a[href^="tel:"] {
+  white-space: nowrap;
+}
 .text-link {
   color: var(--ink);
   font-weight: 600;
@@ -702,7 +705,7 @@ main,
 /* Stats */
 .stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: clamp(4rem, 2.5rem + 5vw, 7rem);
   border-top: 1px solid var(--line-strong);
 }
@@ -851,6 +854,10 @@ main,
   transition:
     opacity 0.8s var(--ease-out),
     transform 1.4s var(--ease-out);
+}
+/* Keep the subject (e.g. the wind turbine) in frame on the tall crop */
+.services__frame img.pos-right {
+  object-position: right center;
 }
 .services__frame img.is-active {
   opacity: 1;
@@ -1239,24 +1246,31 @@ main,
 .footer-contact span {
   padding-block: 0.6rem;
 }
-.site-footer__word {
-  margin-top: var(--s-5);
-  font-family: var(--font-serif);
-  font-size: clamp(6rem, 2rem + 22vw, 22rem);
-  font-weight: 500;
-  line-height: 0.8;
-  letter-spacing: -0.04em;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(245, 241, 232, 0.14);
-  user-select: none;
-  white-space: nowrap;
+.footer-legal {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  font-size: var(--fs-small);
+  font-variant-numeric: tabular-nums;
+}
+.footer-legal div {
+  display: flex;
+  gap: 0.5em;
+}
+.footer-legal dt {
+  min-width: 2.2em;
+  color: var(--on-ink-soft);
+  opacity: 0.7;
+}
+.footer-legal dd {
+  margin: 0;
 }
 .site-footer__bottom {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--s-1) var(--s-3);
-  margin-top: var(--s-4);
+  margin-top: var(--s-5);
   padding-top: var(--s-3);
   border-top: 1px solid var(--line-light);
   font-size: var(--fs-small);
@@ -1541,15 +1555,6 @@ main,
   }
   .stats__item {
     padding-inline: var(--s-2);
-  }
-  .stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .stats__item:nth-child(3) {
-    grid-column: 1 / -1;
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    margin-top: var(--s-4);
   }
   .acc__a p {
     padding-right: 0;
