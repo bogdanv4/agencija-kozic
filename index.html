@@ -1,245 +1,647 @@
 <!doctype html>
-<html lang="en">
+<html lang="sr-Latn" class="no-js">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Računovodstvena agencija Kozić | Knjigovodstvene usluge Beograd</title>
     <meta
       name="description"
-      content="Računovodstvena agencija Kozić - Vaš partner u vođenju poslovnih finansija."
+      content="Računovodstvena agencija Kozić iz Beograda — vođenje poslovnih knjiga, PDV, završni računi, eko takse, osnivanje firmi i kadrovska administracija. Od 2005. godine, preko 300 klijenata."
     />
+    <meta name="theme-color" content="#f5f1e8" />
+    <link rel="canonical" href="https://agencijakozic.rs/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="sr_RS" />
+    <meta property="og:title" content="Računovodstvena agencija Kozić — Vaše finansije, naša briga" />
     <meta
-      name="keywords"
-      content="računovodstvo, knjigovodstvo, PDV, eko takse, završni računi, prijave zaposlenih"
+      property="og:description"
+      content="Pouzdano računovodstvo za preduzetnike i firme u Beogradu, od 2005. godine."
     />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-    <link
-      rel="preload"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-      />
-    </noscript>
+    <meta property="og:url" content="https://agencijakozic.rs/" />
+    <meta property="og:image" content="https://agencijakozic.rs/img/hero.webp" />
+
     <link rel="icon" href="./img/logo.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-      crossorigin=""
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap"
     />
+    <link rel="preload" href="./img/hero.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+      // Failsafe: if the main script never runs, show all content.
+      setTimeout(function () {
+        if (!document.documentElement.classList.contains("is-ready")) {
+          document.documentElement.classList.add("no-anim", "is-ready");
+        }
+      }, 3500);
+    </script>
     <script src="./js/script.js" defer></script>
-    <script
-      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-      crossorigin=""
-      defer
-    ></script>
-    <title>
-      Računovodstvena agencija Kozić | Knjigovodstvene usluge Beograd
-    </title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AccountingService",
+        "name": "Računovodstvena agencija Kozić",
+        "url": "https://agencijakozic.rs/",
+        "logo": "https://agencijakozic.rs/img/logo.svg",
+        "image": "https://agencijakozic.rs/img/hero.webp",
+        "telephone": "+381113961445",
+        "email": "agencijaboki@mts.rs",
+        "foundingDate": "2005",
+        "vatID": "103481365",
+        "taxID": "103481365",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Braće Jerković 185a",
+          "addressLocality": "Beograd",
+          "postalCode": "11000",
+          "addressCountry": "RS"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.7643025348378,
+          "longitude": 20.4987253680443
+        },
+        "areaServed": "Beograd"
+      }
+    </script>
   </head>
+
   <body id="top">
-    <div class="topnav" id="myTopnav">
-      <a href="#home" class="logo-link active">
-        <img src="./img/logo.svg" alt="Agencija Kozić" />
-      </a>
-      <a href="#usluge">Usluge</a>
-      <a href="#o-nama">O nama</a>
-      <a href="#kontakt">Kontakt</a>
-      <a href="#" id="burger-icon" class="icon" aria-label="Open Menu">
-        <i class="fa fa-bars"></i>
-      </a>
-    </div>
-    <main>
-      <div class="hero" id="home">
-        <div class="hero-text">
-          <h1>
-            Vaše finansije <br />
-            naša briga
-          </h1>
-          <p>
-            Dobrodošli! <br />
-            Mi smo Računovodstvena agencija Kozić, vaš dugogodišnji partner u
-            vođenju poslovnih finansija. Naš zadatak je da vam olakšamo
-            poslovanje, da se ne brinete o knjigama, papirima i rokovima, već da
-            imate više vremena za svoj posao i svoje ideje. Verujemo u otvorenu
-            komunikaciju, poverenje i jednostavna rešenja. Tu smo da vam
-            objasnimo sve što nije jasno i da zajedno pronađemo najbolji način
-            da vaše poslovanje bude uredno, sigurno i uspešno.
-          </p>
-          <a href="#kontakt" class="hero-button">Kontaktirajte nas</a>
-        </div>
+    <a class="skip-link" href="#main">Preskoči na sadržaj</a>
+
+    <!-- ============ Header ============ -->
+    <header class="site-header" id="siteHeader">
+      <div class="container site-header__inner">
+        <a href="#top" class="brand" aria-label="Agencija Kozić — početak stranice">
+          <svg class="brand__mark" viewBox="0 0 97 130" aria-hidden="true" focusable="false">
+            <use href="#logo-mark"></use>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">Kozić</span>
+            <span class="brand__tag">Računovodstvena agencija</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Glavna navigacija">
+          <ul class="nav__list">
+            <li><a href="#usluge" class="nav__link">Usluge</a></li>
+            <li><a href="#o-nama" class="nav__link">O nama</a></li>
+            <li><a href="#pitanja" class="nav__link">Pitanja</a></li>
+            <li><a href="#kontakt" class="nav__link">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <a href="tel:+381113961445" class="btn btn--ghost btn--sm header-cta">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <span>011 396 1445</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="visually-hidden">Otvori meni</span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+        </button>
       </div>
+    </header>
 
-      <!-- Our Services Section -->
-      <section id="usluge" class="services-section">
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobilna navigacija">
+        <ul class="mobile-menu__list">
+          <li style="--i: 0"><a href="#usluge"><span>01</span>Usluge</a></li>
+          <li style="--i: 1"><a href="#o-nama"><span>02</span>O nama</a></li>
+          <li style="--i: 2"><a href="#pitanja"><span>03</span>Pitanja</a></li>
+          <li style="--i: 3"><a href="#kontakt"><span>04</span>Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__foot" style="--i: 4">
+        <a href="tel:+381113961445">+381 11 396 1445</a>
+        <a href="mailto:agencijaboki@mts.rs">agencijaboki@mts.rs</a>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ============ Hero ============ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow hero__eyebrow" data-load="0">
+              <span class="eyebrow__rule" aria-hidden="true"></span>
+              Računovodstvena agencija · Beograd
+            </p>
+
+            <h1 class="hero__title" id="hero-title">
+              <span class="line"><span class="line__inner" data-load="1">Vaše finansije,</span></span>
+              <span class="line"><span class="line__inner" data-load="2"><em>naša briga.</em></span></span>
+            </h1>
+
+            <p class="hero__lead" data-load="3">
+              Vaš dugogodišnji partner u vođenju poslovnih finansija. Preuzimamo knjige, papire i
+              rokove — da biste vi imali vremena za svoj posao i svoje ideje.
+            </p>
+
+            <div class="hero__actions" data-load="4">
+              <a href="#kontakt" class="btn btn--primary">
+                <span>Zakažite razgovor</span>
+                <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+              <a href="#usluge" class="btn btn--link">Pogledajte usluge</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-load="2">
+            <div class="arch">
+              <div class="arch__reveal">
+                <img
+                  src="./img/hero.webp"
+                  alt="Naočare i kalkulator na otvorenoj svesci sa računskim beleškama"
+                  width="667"
+                  height="1000"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <div class="seal" aria-hidden="true">
+              <svg viewBox="0 0 200 200" class="seal__ring">
+                <defs>
+                  <path id="sealPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" />
+                </defs>
+                <text>
+                  <textPath href="#sealPath" startOffset="0" textLength="462" lengthAdjust="spacing">
+                    Poverenje · Preciznost · Od 2005 ·
+                  </textPath>
+                </text>
+              </svg>
+              <svg class="seal__mark" viewBox="0 0 97 130"><use href="#logo-mark"></use></svg>
+            </div>
+          </div>
+        </div>
+
         <div class="container">
-          <h2 class="section-heading">Naše Usluge</h2>
-          <div class="services-grid">
-            <div class="service-card">
-              <img src="./img/usluge1.webp" alt="Usluga 1" />
-              <div class="service-content">
-                <h3>Vođenje Poslovnih Knjiga</h3>
-                <p>
-                  Vođenje poslovnih knjiga uz tačno, ažurno i pouzdano praćenje
-                  vašeg poslovanja.
-                </p>
-              </div>
+          <dl class="stats" data-reveal>
+            <div class="stats__item">
+              <dt>Godina iskustva</dt>
+              <dd><span data-count="years">20</span>+</dd>
             </div>
-            <div class="service-card">
-              <img src="./img/usluge2.webp" alt="Usluga 2" />
-              <div class="service-content">
-                <h3>Osnivanje Firmi i Udruženja</h3>
-                <p>
-                  Osnivanje firmi i udruženja uz kompletnu administrativnu i
-                  stručnu podršku.
-                </p>
-              </div>
+            <div class="stats__item">
+              <dt>Zadovoljnih klijenata</dt>
+              <dd><span data-count="300">300</span>+</dd>
             </div>
-            <div class="service-card">
-              <img src="./img/usluge3.webp" alt="Usluga 3" />
-              <div class="service-content">
-                <h3>PDV Obračuni</h3>
-                <p>PDV obračuni u skladu sa važećim propisima i rokovima.</p>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ============ Statement ============ -->
+      <section class="statement" aria-label="Naša misija">
+        <div class="container">
+          <p class="statement__text" data-words>
+            Verujemo u otvorenu komunikaciju, poverenje i jednostavna rešenja. Tu smo da objasnimo
+            sve što nije jasno i da zajedno pronađemo način da vaše poslovanje bude uredno, sigurno
+            i uspešno.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ Services ============ -->
+      <section class="services section" id="usluge" aria-labelledby="usluge-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__rule" aria-hidden="true"></span>Usluge
+            </p>
+            <h2 class="section-title" id="usluge-title" data-reveal style="--d: 0.08s">
+              Sve što vaše poslovanje traži, <em>na jednom mestu.</em>
+            </h2>
+            <p class="section-lead" data-reveal style="--d: 0.16s">
+              Od osnivanja firme do završnog računa — vodimo računa o svakom koraku, u skladu sa
+              važećim propisima i zakonskim rokovima.
+            </p>
+          </header>
+
+          <div class="services__layout">
+            <ol class="services__list">
+              <li class="service" data-service="0" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge1.webp" alt="" width="600" height="400" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">01</span>
+                <div class="service__body">
+                  <h3 class="service__title">Vođenje poslovnih knjiga</h3>
+                  <p>Tačno, ažurno i pouzdano praćenje vašeg poslovanja — da u svakom trenutku znate gde stojite.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+              <li class="service" data-service="1" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge2.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">02</span>
+                <div class="service__body">
+                  <h3 class="service__title">Osnivanje firmi i udruženja</h3>
+                  <p>Kompletna administrativna i stručna podrška od ideje do registracije i prvog radnog dana.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+              <li class="service" data-service="2" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge3.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">03</span>
+                <div class="service__body">
+                  <h3 class="service__title">PDV obračuni</h3>
+                  <p>Obračun i prijava PDV-a u skladu sa važećim propisima, uvek pre isteka roka.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+              <li class="service" data-service="3" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge4.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">04</span>
+                <div class="service__body">
+                  <h3 class="service__title">Eko takse</h3>
+                  <p>Obračun i prijava eko taksi u skladu sa zakonskim obavezama — bez iznenađenja.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+              <li class="service" data-service="4" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge5.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">05</span>
+                <div class="service__body">
+                  <h3 class="service__title">Završni računi</h3>
+                  <p>Izrada i predaja završnih računa u zakonskim rokovima, uz jasno objašnjenje rezultata.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+              <li class="service" data-service="5" data-reveal>
+                <figure class="service__media">
+                  <img src="./img/usluge6.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                </figure>
+                <span class="service__num">06</span>
+                <div class="service__body">
+                  <h3 class="service__title">Prijave i odjave zaposlenih</h3>
+                  <p>Tačna i blagovremena kadrovska administracija, obračun zarada i doprinosa.</p>
+                </div>
+                <svg class="icon service__arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </li>
+            </ol>
+
+            <div class="services__stage" aria-hidden="true">
+              <div class="services__frame">
+                <img class="is-active" src="./img/usluge1.webp" alt="" width="600" height="400" loading="lazy" decoding="async" />
+                <img src="./img/usluge2.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                <img src="./img/usluge3.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                <img class="pos-right" src="./img/usluge4.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                <img src="./img/usluge5.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
+                <img src="./img/usluge6.webp" alt="" width="1000" height="667" loading="lazy" decoding="async" />
               </div>
-            </div>
-            <div class="service-card">
-              <img src="./img/usluge4.webp" alt="Usluga 4" />
-              <div class="service-content">
-                <h3>Eko Takse</h3>
-                <p>
-                  Obračun i prijava eko taksi u skladu sa zakonskim obavezama.
-                </p>
-              </div>
-            </div>
-            <div class="service-card">
-              <img src="./img/usluge5.webp" alt="Usluga 5" />
-              <div class="service-content">
-                <h3>Završni Računi</h3>
-                <p>Izrada i predaja završnih računa u zakonskim rokovima.</p>
-              </div>
-            </div>
-            <div class="service-card">
-              <img src="./img/usluge6.webp" alt="Usluga 6" />
-              <div class="service-content">
-                <h3>Prijave i Odjave Zaposlenih</h3>
-                <p>
-                  Prijave i odjave zaposlenih uz tačnu i blagovremenu
-                  administraciju.
-                </p>
-              </div>
+              <p class="services__caption"><span id="stageNum">01</span> / 06</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- About Us Section -->
-      <section id="o-nama" class="about-section">
-        <div class="container">
-          <h2 class="section-heading">O nama</h2>
-          <div class="about-content">
-            <div class="about-image">
-              <img src="./img/about.webp" alt="O nama" />
+      <!-- ============ About ============ -->
+      <section class="about section" id="o-nama" aria-labelledby="o-nama-title">
+        <div class="container about__grid">
+          <div class="about__visual">
+            <figure class="about__figure" data-reveal="media">
+              <img
+                src="./img/about.webp"
+                alt="Ruke članova tima spojene u znak zajedništva iznad radnog stola"
+                width="667"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+
+          <div class="about__copy">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__rule" aria-hidden="true"></span>O nama
+            </p>
+            <h2 class="section-title" id="o-nama-title" data-reveal style="--d: 0.08s">
+              Partner koji ostaje uz vas <em>godinama.</em>
+            </h2>
+            <div class="prose" data-reveal style="--d: 0.16s">
+              <p>
+                Od osnivanja 2005. godine pružamo visokokvalitetne usluge, bilo da ste preduzetnik,
+                mala firma ili velika kompanija. To ne kažemo samo mi — to je mišljenje preko 300
+                zadovoljnih klijenata.
+              </p>
+              <p>
+                Gradimo dugoročna partnerstva i pružamo podršku u svim aspektima finansijskog
+                poslovanja: brza i precizna komunikacija, personalizovan pristup i digitalni alati
+                koji olakšavaju svakodnevni rad. Nismo samo vaše računovodstvo — mi smo poslovni
+                partner koji pomaže u donošenju odluka.
+              </p>
             </div>
-            <div class="about-text">
-              <h3>Računovodstvena agencija Kozić</h3>
-              <p>
-                Agencija Kozić je agencija sa višegodišnjim iskustvom iz oblasti
-                računovodstva. Od prvog dana osnivanja 2005. obezbeđujemo
-                visokokvalitetne usluge, bilo da ste preduzetnik, mala firma ili
-                velika kompanija. To ne kažemo samo mi, to je i mišljenje preko
-                300 zadovoljnih klijenata. Transparentnost, odgovornost i
-                profesionalnost, naš opis u 3 reči.
-              </p>
-              <p>
-                Verujemo u izgradnju dugoročnih partnerstava sa našim
-                klijentima, pružajući im podršku u svim aspektima finansijskog
-                poslovanja. Naša misija je da vam olakšamo poslovanje i
-                omogućimo vam da se fokusirate na ono što najbolje znate -
-                razvoj vašeg posla. Obezbeđujemo brzu i preciznu komunikaciju,
-                personalizovan pristup i digitalne alate koji olakšavaju
-                svakodnevno poslovanje. Naša podrška nije samo računovodstvena,
-                mi smo vaš poslovni partner koji pomaže u donošenju poslovnih
-                odluka i koji je tu za vas.
-              </p>
-              <p>
-                Kontaktirajte nas danas i saznajte kako možemo pomoći vašem
-                preduzeću da postigne svoje ciljeve kao i to zašto naši klijenti
-                ostaju sa nama dugi niz godina. Dozvolite nam da vam olakšamo
-                poslovanje i postanemo vaš partner u rastu i uspehu.
-              </p>
-              <br />
-              <a href="#kontakt" class="hero-button">Kontaktirajte nas</a>
-            </div>
+
+            <ul class="values" aria-label="Naše vrednosti">
+              <li class="value" data-reveal style="--d: 0.05s">
+                <span class="value__num">I</span>
+                <div>
+                  <h3>Transparentnost</h3>
+                  <p>Jasne cene, jasni izveštaji i odgovori bez stručnog žargona.</p>
+                </div>
+              </li>
+              <li class="value" data-reveal style="--d: 0.12s">
+                <span class="value__num">II</span>
+                <div>
+                  <h3>Odgovornost</h3>
+                  <p>Svaki rok i svaka obaveza su naša briga, ne vaša.</p>
+                </div>
+              </li>
+              <li class="value" data-reveal style="--d: 0.19s">
+                <span class="value__num">III</span>
+                <div>
+                  <h3>Profesionalnost</h3>
+                  <p>Dve decenije iskustva i stalno praćenje propisa.</p>
+                </div>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <!-- Contact Section -->
-      <section id="kontakt" class="contact-section">
-        <div class="container">
-          <h2 class="section-heading">Kontakt</h2>
-          <div class="contact-content">
-            <div class="contact-item">
-              <i class="fa fa-phone"></i>
-              <div class="contact-info">
-                <h3>Telefon</h3>
-                <a href="tel:+381113961445">
-                  <p>+381 11 396 1445</p>
-                </a>
-                <a href="tel:+38163371669">
-                  <p>+381 63 371 669</p>
-                </a>
+      <!-- ============ FAQ ============ -->
+      <section class="faq section" id="pitanja" aria-labelledby="pitanja-title">
+        <div class="container faq__grid">
+          <header class="faq__head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__rule" aria-hidden="true"></span>Česta pitanja
+            </p>
+            <h2 class="section-title" id="pitanja-title" data-reveal style="--d: 0.08s">
+              Odgovori pre <em>prvog razgovora.</em>
+            </h2>
+            <p class="section-lead" data-reveal style="--d: 0.16s">
+              Niste pronašli odgovor? Pozovite nas na
+              <a href="tel:+381113961445" class="text-link">011 396 1445</a> — rado ćemo objasniti.
+            </p>
+          </header>
+
+          <div class="accordion" data-reveal style="--d: 0.1s">
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Koliko koštaju vaše usluge?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Cena zavisi od oblika poslovanja (preduzetnik ili privredno društvo), da li ste u
+                  sistemu PDV-a, broja zaposlenih i obima dokumentacije. Nakon kratkog razgovora
+                  šaljemo vam jasnu mesečnu ponudu, bez skrivenih troškova.
+                </p>
               </div>
-            </div>
-            <div class="contact-item">
-              <i class="fa fa-envelope"></i>
-              <div class="contact-info">
-                <h3>Email</h3>
-                <p>agencijaboki@mts.rs</p>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Kako da pređem kod vas od drugog knjigovođe?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Prelazak je jednostavniji nego što mislite. Preuzimamo dokumentaciju, proveravamo
+                  stanje knjiga i dogovaramo primopredaju sa prethodnim knjigovođom, tako da vaše
+                  poslovanje teče bez prekida.
+                </p>
               </div>
-            </div>
-            <div class="contact-item">
-              <i class="fa fa-map-marker"></i>
-              <div class="contact-info">
-                <h3>Adresa</h3>
-                <p>Braće Jerković 185a, 11000 Beograd</p>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Radite li sa preduzetnicima i paušalcima?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Da. Radimo sa preduzetnicima (paušalcima i knjigašima), malim firmama i velikim
+                  kompanijama. Pomažemo i pri izboru najpovoljnijeg oblika oporezivanja za vaš posao.
+                </p>
+              </div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Možete li da mi pomognete da osnujem firmu?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Naravno. Vodimo vas kroz ceo proces osnivanja firme ili udruženja — od izbora
+                  pravne forme i delatnosti, preko registracije, do otvaranja računa i prijave prvih
+                  zaposlenih.
+                </p>
+              </div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Kako vam dostavljam dokumentaciju?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Kako vam najviše odgovara — lično u našoj kancelariji ili elektronski, putem
+                  e-pošte. Dogovorićemo ritam dostave koji odgovara vašem poslovanju.
+                </p>
+              </div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">
+                <span>Ko vodi računa o rokovima?</span>
+                <span class="acc__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="acc__a">
+                <p>
+                  Mi. PDV prijave, obračuni zarada i doprinosa, eko takse i završni računi — pratimo
+                  sve zakonske rokove umesto vas i javljamo se na vreme ako nam nešto treba.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CTA band ============ -->
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container cta-band__inner">
+          <h2 class="cta-band__title" id="cta-title" data-reveal>
+            Prepustite nam knjige.<br /><em>Vi vodite posao.</em>
+          </h2>
+          <div class="cta-band__actions" data-reveal style="--d: 0.12s">
+            <a href="tel:+381113961445" class="btn btn--light">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              <span>Pozovite nas</span>
+            </a>
+            <a href="mailto:agencijaboki@mts.rs" class="btn btn--outline-light">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+              <span>Pišite nam</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Contact ============ -->
+      <section class="contact section" id="kontakt" aria-labelledby="kontakt-title">
+        <div class="container contact__grid">
+          <div class="contact__info">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__rule" aria-hidden="true"></span>Kontakt
+            </p>
+            <h2 class="section-title" id="kontakt-title" data-reveal style="--d: 0.08s">
+              Svratite na <em>kafu i razgovor.</em>
+            </h2>
+
+            <ul class="contact__list">
+              <li class="contact-item" data-reveal style="--d: 0.12s">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg class="icon"><use href="#i-phone"></use></svg>
+                </span>
+                <div>
+                  <h3>Telefon</h3>
+                  <a href="tel:+381113961445">+381 11 396 1445</a>
+                  <a href="tel:+38163371669">+381 63 371 669</a>
+                </div>
+              </li>
+              <li class="contact-item" data-reveal style="--d: 0.18s">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg class="icon"><use href="#i-mail"></use></svg>
+                </span>
+                <div>
+                  <h3>E-pošta</h3>
+                  <a href="mailto:agencijaboki@mts.rs">agencijaboki@mts.rs</a>
+                </div>
+              </li>
+              <li class="contact-item" data-reveal style="--d: 0.24s">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg class="icon"><use href="#i-pin"></use></svg>
+                </span>
+                <div>
+                  <h3>Adresa</h3>
+                  <p>Braće Jerković 185a<br />11000 Beograd</p>
+                  <a
+                    class="text-link"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=44.7643025348378,20.4987253680443"
+                    target="_blank"
+                    rel="noopener"
+                    >Otvori u mapama<span class="visually-hidden"> (otvara se u novom prozoru)</span></a
+                  >
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact__map" data-reveal="media">
+            <div class="map" id="map" role="region" aria-label="Mapa lokacije kancelarije">
+              <div class="map__placeholder">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+                <span>Braće Jerković 185a, Beograd</span>
               </div>
             </div>
           </div>
-          <div class="contact-map" id="map"></div>
         </div>
       </section>
     </main>
 
-    <!-- Footer Section -->
-    <footer class="footer">
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
       <div class="container">
-        <div class="footer-content">
-          <div class="footer-logo">
-            <img src="./img/logo.svg" alt="Agencija Kozić" />
-          </div>
-          <div class="footer-text">
-            <p>
-              &copy; 2026 Računovodstvena agencija Kozić. Sva prava zadržana.
-            </p>
-          </div>
+        <div class="site-footer__top">
+          <a href="#top" class="brand brand--light" aria-label="Agencija Kozić — nazad na vrh">
+            <svg class="brand__mark" viewBox="0 0 97 130" aria-hidden="true" focusable="false">
+              <use href="#logo-mark"></use>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">Kozić</span>
+              <span class="brand__tag">Računovodstvena agencija</span>
+            </span>
+          </a>
+
+          <nav aria-label="Navigacija u podnožju">
+            <ul class="footer-nav">
+              <li><a href="#usluge">Usluge</a></li>
+              <li><a href="#o-nama">O nama</a></li>
+              <li><a href="#pitanja">Pitanja</a></li>
+              <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+          </nav>
+
+          <address class="footer-contact">
+            <a href="tel:+381113961445">+381 11 396 1445</a>
+            <a href="mailto:agencijaboki@mts.rs">agencijaboki@mts.rs</a>
+            <span>Braće Jerković 185a, Beograd</span>
+            <dl class="footer-legal">
+              <div><dt>PIB</dt> <dd>103481365</dd></div>
+              <div><dt>MB</dt> <dd>56584846</dd></div>
+            </dl>
+          </address>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p>&copy; <span id="year">2026</span> Računovodstvena agencija Kozić. Sva prava zadržana.</p>
+          <p>Od 2005. godine uz vaše poslovanje.</p>
         </div>
       </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
-      <i class="fa fa-arrow-up"></i>
+    <!-- Back to top with scroll progress -->
+    <a href="#top" class="to-top" id="toTop" aria-label="Nazad na vrh stranice">
+      <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" pathLength="100" />
+      </svg>
+      <svg class="icon to-top__icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
     </a>
+
+    <!-- ============ SVG sprite ============ -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="logo-mark" viewBox="0 0 97 130">
+          <g transform="translate(-56, 0)" fill="currentColor">
+            <path d="M105.47,0h-2.27l-16.35,37.46h6.14l7.82-17.78,7.62,17.78h13.04L105.47,0ZM62.4,89.35c-.94.79-3,1.43-6.2,1.93v1.83h11.01v-10.36c-1.72,3.18-3.33,5.38-4.81,6.6ZM144.55,87.1c-2.11-1.82-4.46-5.78-7.05-11.88l-8.35-19.73c-1.01.83-2.09,1.78-3.25,2.84-.38.34-1.78,1.7-6.64,6.63l4.35,10.26c1.82,4.26,2.73,7.38,2.73,9.36,0,1.48-.65,2.74-1.94,3.77-1.3,1.03-3.78,1.64-7.46,1.82v2.49h36.43v-2.49c-3.77-.23-6.71-1.25-8.82-3.07ZM79.66,43.12l-7.04,16.3v37.24h12.23v-10.41l3.54,3.49v-3.3l-3.71-.26c-5.24-.37-6.45-1.18-6.49-1.21-.35-.27-.47-.46-.49-.53,0-.54.2-2.24,1.99-6.35l5.16-11.87v-7.85c0-.44,0-.86.01-1.27,0-.4.01-.78.03-1.14.07-2.91.31-4.9.72-5.98.51-1.35,1.43-2.37,2.74-3.05.2-.1.39-.2.59-.29,1.58-.73,3.21-1.12,4.88-1.16l1.03-2.36h-15.19ZM128.27,43.12h-17.94v2.35h1.97c2.12,0,3.63.37,4.52,1.12.9.74,1.34,1.59,1.34,2.57,0,1.27-.57,2.75-1.72,4.44-.31.46-.69.97-1.15,1.54-.47.59-1.03,1.25-1.66,1.96-1.26,1.43-2.83,3.08-4.7,4.98-1.22,1.23-2.57,2.57-4.06,4h7.67c1.46-1.49,2.78-2.82,3.94-4,3.83-3.88,6.07-6.12,6.71-6.7,1.57-1.44,3.02-2.68,4.34-3.73,1.21-.97,2.32-1.77,3.33-2.4l-2.59-6.13ZM90.19,57.66c0,.4,0,.82,0,1.27v3.71h11.63c1.61-1.95,2.91-3.6,3.98-4.98h-15.6Z" />
+            <path d="M153.39,126.9v2.36h-41.09v-2.36c2.46,0,4.24-.41,5.32-1.23,1.08-.83,1.63-1.75,1.63-2.77s-.21-1.92-.61-2.73c-.4-.8-1.73-2.31-3.98-4.51l-26.27-25.92-3.54-3.49v27.76c0,4.36.27,7.24.83,8.64.42,1.06,1.31,1.97,2.67,2.73,1.83,1.02,3.76,1.52,5.8,1.52h2.93v2.36h-36.82v-2.36h3.06c3.57,0,6.16-1.03,7.77-3.11,1.02-1.35,1.53-4.61,1.53-9.78v-55.64c0-4.36-.28-7.26-.83-8.7-.42-1.02-1.29-1.91-2.61-2.67-1.87-1.02-3.82-1.53-5.86-1.53h-3.06v-2.35h36.82v2.35h-2.93c-.11,0-.22,0-.33.01-1.67.04-3.3.43-4.88,1.16-.2.09-.39.19-.59.29-1.31.68-2.23,1.7-2.74,3.05-.41,1.08-.65,3.07-.72,5.98-.02.36-.03.74-.03,1.14-.01.41-.01.83-.01,1.27v26.36c.85-.81,3.76-3.5,8.73-8.07,4.37-3.99,8.13-7.51,11.29-10.58,1.49-1.43,2.84-2.77,4.06-4,1.87-1.9,3.44-3.55,4.7-4.98.63-.71,1.19-1.37,1.66-1.96.46-.57.84-1.08,1.15-1.54,1.15-1.69,1.72-3.17,1.72-4.44,0-.98-.44-1.83-1.34-2.57-.89-.75-2.4-1.12-4.52-1.12h-1.97v-2.35h31.72v2.35c-1.87.05-3.57.3-5.1.77-1.53.46-3.4,1.36-5.6,2.7-.16.1-.32.2-.49.31-1.01.63-2.12,1.43-3.33,2.4-1.32,1.05-2.77,2.29-4.34,3.73-.64.58-2.88,2.82-6.71,6.7-1.16,1.18-2.48,2.51-3.94,4-.72.73-1.48,1.51-2.28,2.32l-13.18,13.09,31.85,31.57c5.22,5.21,9.68,8.75,13.37,10.64,3.7,1.88,7.39,2.95,11.09,3.2Z" />
+          </g>
+        </symbol>
+
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 19V5M6 11l6-6 6 6" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </symbol>
+      </defs>
+    </svg>
   </body>
 </html>
